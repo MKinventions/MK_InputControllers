@@ -10,7 +10,7 @@ class JOYSTICK {
 public:
 
   JOYSTICK(uint8_t gpioPin);
-  void begin();
+  void begin(); 
   uint16_t readRaw();
   uint8_t readJoystick(direction_t direction, uint8_t value, uint16_t resolution);  
 
